@@ -3,7 +3,7 @@
 ![C++17](https://img.shields.io/badge/C%2B%2B-17-blue.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
-A curated, battle-tested C++17 competitive programming library and problem-solving archive for **Codeforces, CodeChef, AtCoder, and Project Euler** by **Shivam Kumar Jha** (`Shivamjha07-ctrl`).
+A curated, battle-tested C++17 competitive programming library by **Shivam Kumar Jha** (`Shivamjha07-ctrl`).
 
 ## Library Coverage
 | Module | Algorithms & Data Structures | Header |
